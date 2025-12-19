@@ -1,0 +1,3 @@
+deployment:
+  imageRepo: abhishekyalla/mongodb
+  imageVersion: v1
